@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="./Purva-GitHub-Banner.png"
+       alt="Purva Patel — Cyber Security, Python and Machine Learning"
+       width="100%">
+</p>
+
 ### Hi, I'm Purva 👋
 
 BSc (Hons) Computer Science (Cyber Security) graduate from the University of Greenwich, based in London. I'm currently job hunting across cyber security, IT support, and tech-adjacent roles — happy to talk if you're hiring or just want to chat tech.
