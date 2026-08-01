@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/30614648/README.md)
 ### Hi, I'm Purva 👋
 
 BSc (Hons) Computer Science (Cyber Security) graduate from the University of Greenwich, based in London. I'm currently job hunting across cyber security, IT support, and tech-adjacent roles — happy to talk if you're hiring or just want to chat tech.
