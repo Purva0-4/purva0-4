@@ -1,16 +1,25 @@
-## Hi there 👋
+[README.md](https://github.com/user-attachments/files/30614648/README.md)
+### Hi, I'm Purva 👋
 
-<!--
-**Purva0-4/purva0-4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BSc (Hons) Computer Science (Cyber Security) graduate from the University of Greenwich, based in London. I'm currently job hunting across cyber security, IT support, and tech-adjacent roles — happy to talk if you're hiring or just want to chat tech.
 
-Here are some ideas to get you started:
+## 🔧 What I work with
+`Python` · `scikit-learn` · `XGBoost` · `Streamlit` · `pandas` · `C#` · `SQL databases` · `Git/GitHub`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Interests:** log analysis, data visualisation, web security
+
+## 📌 Featured project
+
+**[Phishing Email Detection using Feature Fusion](https://github.com/Purva0-4/Machine-Learning-Based-Phishing-Email-Detection-Using-Metadata-Content-and-URL-Feature-Fusion)**
+My final year project — a machine learning pipeline that classifies emails as phishing or legitimate by combining email content (TF-IDF), metadata, and URL-based indicators. Compared Logistic Regression, Random Forest and XGBoost; final model hit **96.57% accuracy** and **99.31% ROC-AUC**, deployed as an interactive Streamlit app.
+
+## 🛠️ Other projects
+- **Automated Shop Inventory & Checkout System** — C#, database design; full UI with basket/checkout, real-time stock updates, and automated restock email alerts
+- **Home Security Camera System** — planned and configured a multi-camera IP surveillance setup with NVR and remote access
+- **Custom PC Build & Network Setup** — built a PC from individual components and set up a small home network for file sharing
+
+## 💼 Background
+Hands-on experience across cyber security, IT support and business tech through internships at **Heathrow**, **TCS**, **Vodafone**, **Fujitsu**, and **Barclays**, plus data analysis experience at **Allianz** and customer-facing roles at **Lidl** and as a **Student Ambassador** at Greenwich.
+
+## 📫 Get in touch
+[LinkedIn](https://linkedin.com/in/purva-patel04)
