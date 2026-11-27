@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/35518465/README.md)
+
 <p align="center">
   <img src="./Purva-GitHub-Banner.png"
        alt="Purva Patel: Cyber Security, Python and Machine Learning"
